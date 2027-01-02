@@ -2,10 +2,9 @@
 
 # LAZORR
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Linux+Internals+%26+Security+Engineering;Rust+%7C+C+%7C+Python+%7C+Bash;Always+thinking+three+steps+ahead" alt="0xlazorr typing banner" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Linux+Internals+%26+Security+Engineering;Rust+%7C+C+%7C+Python+%7C+Bash;Breaking+%26+Hardening+Linux" alt="0xlazorr typing banner" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://lazorr.vercel.app/)
-[![0xlazorr](https://img.shields.io/badge/0xlazorr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xlazorr)
 [![0xlazorr](https://img.shields.io/badge/0xlazorr-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/0xlazorr)
 [![Lazorr1](https://img.shields.io/badge/Lazorr1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Lazorr1)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/lazarus-ebi)
@@ -57,7 +56,7 @@ firmware/   image unpackers, secure boot verification, serial framing
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![LLVM / eBPF](https://img.shields.io/badge/LLVM%20%2F%20eBPF-262D3A?style=for-the-badge&logo=llvm&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-D62828?style=for-the-badge&logo=git&logoColor=white)
 ![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
@@ -70,8 +69,8 @@ firmware/   image unpackers, secure boot verification, serial framing
 - Playing CTFs on HackTheBox and TryHackMe.
 - Reading security write-ups and digging into new vulnerabilities.
 - Building and shipping open-source security tools.
-- Listening to music while hunting bugs.
-- Playing chess (always thinking three steps ahead of the defender).
+- Listening to music.
+- Playing chess.
 
 <div align="center">
 <br />
